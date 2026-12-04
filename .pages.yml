@@ -1,6 +1,6 @@
 content:
   - name: home
-    label: Trailing period main
+    label: Trailing period test branch
     type: file
     path: index.yml
     fields:
