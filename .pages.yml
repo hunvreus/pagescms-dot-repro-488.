@@ -1,0 +1,9 @@
+content:
+  - name: home
+    label: Trailing period main
+    type: file
+    path: index.yml
+    fields:
+      - name: title
+        label: Title
+        type: string
